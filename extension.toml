@@ -1,0 +1,7 @@
+id = "houston-theme"
+name = "Houston"
+version = "0.1.0"
+schema_version = 1
+authors = ["Shinya Fujino <shf0811@gmail.com>"]
+description = "A theme featuring cool blues, minty greens, and soft purples. Port of Astro's Houston theme for VS Code."
+repository = "https://github.com/morinokami/houston-zed"
